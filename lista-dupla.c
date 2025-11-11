@@ -40,18 +40,6 @@ int main() {
 
     imprimir(lista);
 
-    inserirFim(lista, p4);
-    inserirFim(lista, p1);
-    imprimir(lista);
-
-    removerInicio(lista);
-    removerInicio(lista);
-    imprimir(lista);
-
-    removerfim(lista);
-    removerfim(lista);
-    imprimir(lista);
-
     return 0;
 }
 
